@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Compiled output
+*.o
+*.a
+*.so
+a.out
+
+# Editor and OS files
+*~
+*.swp
+*.swo
+.DS_Store
+
+# Logs, archives and secrets
+*.log
+*.tgz
+.env
+node_modules/
+hsh
+monty
